@@ -82,7 +82,7 @@ jobs:
 
       - name: Upload RSpec logs
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: rspec-logs
           path: rspec_results.log
@@ -90,7 +90,7 @@ jobs:
           retention-days: 1
 
       - name: Upload coverage artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: coverage-data
           path: coverage/
